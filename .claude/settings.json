@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(grep -n \"^function parseItem\\\\|raw: text,\\\\|return item;\\\\|if \\(k === 'Class'\\){\\\\|return gated\\(cond,\\\\`Item Class\\\\|Não consegui parsing\\\\|const verdict = document.createElement\\\\|container.appendChild\\(verdict\\);\" index.html)",
+      "Bash(node -e 'const fs=require\\(\"fs\"\\);const c=fs.readFileSync\\(\"index.html\",\"utf8\"\\).match\\(/<script>\\([\\\\s\\\\S]*\\)<\\\\/script>/\\)[1];fs.writeFileSync\\(\"/tmp/c.js\",c\\);')",
+      "Bash(node --check /tmp/c.js)",
+      "Bash(rm -f /tmp/c.js)"
+    ]
+  }
+}
